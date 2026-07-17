@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bentzen — Build. Design. Elevate. Premium app, web, software development & digital marketing agency based in Ahmedabad, India.">
+<meta name="keywords" content="Bentzen, app development, website development, custom software, Facebook ads, Google ads, Instagram ads, WhatsApp automation, UGC ads, Ahmedabad">
+<meta name="author" content="Bentzen">
+<meta property="og:title" content="Bentzen — Build • Design • Elevate">
+<meta property="og:description" content="Premium digital agency crafting apps, websites, custom software & data‑driven ad campaigns.">
+<meta property="og:image" content="https://i.postimg.cc/tgjX9V2Y/Bentzen-Logo-modified.png">
+<meta property="og:type" content="website">
+<title>Bentzen — Build • Design • Elevate</title>
+<link rel="icon" type="image/png" href="https://i.postimg.cc/tgjX9V2Y/Bentzen-Logo-modified.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cur"></div>
+<div class="cursor-dot" id="curDot"></div>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="loader-code" id="lCode"></div>
+  <div class="loader-vignette"></div>
+  <div class="loader-logo-wrap">
+    <div class="loader-logo"><img src="https://i.postimg.cc/tgjX9V2Y/Bentzen-Logo-modified.png" alt="Bentzen"></div>
+    <div class="loader-title" id="lTitle"></div>
+    <div class="loader-tag" id="lTag">
+      <span class="dot"></span><span>Creative Technology Studio</span><span class="dot"></span>
+    </div>
+    <div class="loader-line-wrap"><div class="loader-line" id="lLine"></div></div>
+    <div class="loader-pct" id="lPct">000</div>
+  </div>
+  <div class="loader-bde" id="lBde">Build <em>•</em> Design <em>•</em> Elevate</div>
+</div>
+
+<!-- Progress / Ambient -->
+<div class="prog" id="prog"></div>
+<div class="temp-ind"><div class="temp-dot" id="tDot"></div><div class="temp-lbl" id="tLbl">3200K</div></div>
+<div class="sec-lbl" id="sLbl">Introduction</div>
+<div class="glow g1" id="gw1"></div>
+<div class="glow g2" id="gw2"></div>
+<div class="vignette"></div>
+<div class="grain"></div>
+
+<!-- 3D Canvas -->
+<canvas id="scene-canvas"></canvas>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <a href="#hero" class="nav-logo" data-nav>
+    <img src="https://i.postimg.cc/tgjX9V2Y/Bentzen-Logo-modified.png" alt="Bentzen">
+    <span>BENTZEN</span>
+  </a>
+  <div class="nav-links" id="navLinks">
+    <a href="#services" data-nav>Services</a>
+    <a href="#about" data-nav>About</a>
+    <a href="#portfolio" data-nav>Portfolio</a>
+    <a href="#blog" data-nav>Blog</a>
+    <a href="#faq" data-nav>FAQ</a>
+    <a href="#contact" data-nav>Contact</a>
+  </div>
+  <a href="#contact" class="nav-cta" data-nav>Start a Project</a>
+  <div class="nav-burger" id="navBurger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-drawer" id="mobDrawer">
+  <a href="#services" data-nav>Services</a>
+  <a href="#about" data-nav>About</a>
+  <a href="#portfolio" data-nav>Portfolio</a>
+  <a href="#blog" data-nav>Blog</a>
+  <a href="#faq" data-nav>FAQ</a>
+  <a href="#contact" data-nav>Contact</a>
+</div>
+
+<div class="scroll-wrap" id="scrollWrap">
+
+  <!-- HERO ─────────────────────────────────────────── -->
+  <section class="sec" id="hero" data-sec="hero" data-temp="3200" data-tcol="#c8956c">
+    <div class="hero-slider" id="heroSlider"></div>
+    <div class="hero-slide-nav" id="heroSlideNav"></div>
+    <div class="hero" id="h0">
+      <div class="hero-lbl" id="heroLbl">Bentzen — Est. 2020</div>
+      <h1 id="heroTitle">We <em>build, design</em> and elevate ambitious digital brands</h1>
+      <p id="heroSub">A full‑stack creative technology studio crafting apps, websites, custom software and data‑driven ad campaigns for founders, enterprises and challenger brands worldwide.</p>
+      <div class="hero-ctas">
+        <a href="#services" class="btn btn-solid" data-nav>Our Services <i class="fas fa-arrow-right"></i></a>
+        <a href="#contact" class="btn btn-ghost" data-nav>Start a Project <i class="fas fa-paper-plane"></i></a>
+      </div>
+      <div class="hero-stats" id="heroStats">
+        <div class="hero-stat"><div class="n" data-count="150">0</div><div class="l">Projects Delivered</div></div>
+        <div class="hero-stat"><div class="n" data-count="98">0</div><div class="l">Client Retention %</div></div>
+        <div class="hero-stat"><div class="n" data-count="12">0</div><div class="l">Industries Served</div></div>
+        <div class="hero-stat"><div class="n" data-count="24">0</div><div class="l">Hour Response</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES ─────────────────────────────────────── -->
+  <section class="sec" id="services" data-sec="services" data-temp="2800" data-tcol="#e0b088">
+    <div class="container">
+      <div class="sec-title-block">
+        <div class="sec-eyebrow">01 — Services</div>
+        <h2 class="sec-title">Everything you need to <em>build & scale</em> a modern brand</h2>
+        <p class="sec-sub">From native mobile apps to lightning‑fast websites, custom enterprise software and data‑driven ad campaigns — we ship production‑grade work under one roof.</p>
+      </div>
+      <div class="svc-grid" id="svcGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT ────────────────────────────────────────── -->
+  <section class="sec" id="about" data-sec="about" data-temp="6500" data-tcol="#5c8fd4">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-txt" id="aboutTxt">
+          <div class="sec-eyebrow">02 — About Bentzen</div>
+          <h2>Engineered with <em>craft</em>. Delivered with intent.</h2>
+          <p><strong style="color:var(--fg)">Bentzen</strong> is a creative technology studio headquartered in Ahmedabad, Gujarat. We partner with founders, enterprises and challenger brands to build the digital products, websites and marketing systems that move real business metrics — installs, signups, revenue.</p>
+          <p>Our team blends senior engineers, product designers and performance‑marketing strategists into a single unit. That means fewer handoffs, faster iteration, and end‑to‑end accountability from first sketch to launch and beyond.</p>
+          <p>We believe premium execution should feel obvious. Interfaces that respond. Code that scales. Campaigns that convert. That is the Bentzen standard.</p>
+          <div class="about-values">
+            <div class="about-value"><i class="fas fa-bolt"></i><h4>Velocity</h4><p>Weekly shippable milestones — no vaporware, no black boxes.</p></div>
+            <div class="about-value"><i class="fas fa-gem"></i><h4>Craft</h4><p>Pixel‑honest UI, typed code, measurable ad performance.</p></div>
+            <div class="about-value"><i class="fas fa-shield-halved"></i><h4>Ownership</h4><p>Your code, your data, your accounts — you keep everything.</p></div>
+            <div class="about-value"><i class="fas fa-arrows-spin"></i><h4>Partnership</h4><p>Ongoing support after launch. We stay in the trenches.</p></div>
+          </div>
+        </div>
+        <div class="about-visual" id="aboutVisual">
+          <div class="av-frame"><img src="https://i.postimg.cc/tgjX9V2Y/Bentzen-Logo-modified.png" alt="Bentzen"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO ────────────────────────────────────── -->
+  <section class="sec" id="portfolio" data-sec="portfolio" data-temp="4000" data-tcol="#d45c8f">
+    <div class="container">
+      <div class="sec-title-block">
+        <div class="sec-eyebrow">03 — Portfolio</div>
+        <h2 class="sec-title">Selected <em>case files</em> — the work speaks first</h2>
+        <p class="sec-sub">Open any project to view the full case study PDF. Download rights included.</p>
+      </div>
+      <div class="port-grid" id="portGrid"></div>
+    </div>
+  </section>
+
+  <!-- REVIEWS ──────────────────────────────────────── -->
+  <section class="sec" id="reviews" data-sec="reviews" data-temp="5500" data-tcol="#8fd4a5">
+    <div class="container">
+      <div class="sec-title-block">
+        <div class="sec-eyebrow">04 — Client Voice</div>
+        <h2 class="sec-title">What our <em>partners</em> say</h2>
+        <p class="sec-sub">Real reviews from businesses that trusted Bentzen with the work.</p>
+      </div>
+      <div class="rev-marquee"><div class="rev-track" id="revTrack"></div></div>
+    </div>
+  </section>
+
+  <!-- BLOG ─────────────────────────────────────────── -->
+  <section class="sec" id="blog" data-sec="blog" data-temp="4200" data-tcol="#d4915c">
+    <div class="container">
+      <div class="sec-title-block">
+        <div class="sec-eyebrow">05 — Blog</div>
+        <h2 class="sec-title">Field notes on <em>craft</em> and code</h2>
+        <p class="sec-sub">Long‑form articles from the Bentzen team on building, designing and shipping premium digital products.</p>
+      </div>
+      <div class="port-grid" id="blogGrid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ ──────────────────────────────────────────── -->
+  <section class="sec" id="faq" data-sec="faq" data-temp="3500" data-tcol="#c8956c">
+    <div class="container">
+      <div class="sec-title-block">
+        <div class="sec-eyebrow">06 — FAQ</div>
+        <h2 class="sec-title">Answers to <em>real</em> questions</h2>
+        <p class="sec-sub">Everything founders and marketing leads ask us before starting a project.</p>
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT ──────────────────────────────────────── -->
+  <section class="sec" id="contact" data-sec="contact" data-temp="3200" data-tcol="#c8956c">
+    <div class="container">
+      <div class="sec-title-block">
+        <div class="sec-eyebrow">07 — Contact</div>
+        <h2 class="sec-title">Let's <em>build</em> what's next</h2>
+        <p class="sec-sub">Tell us about your project. We reply within 24 hours — usually sooner.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" id="contactInfo">
+          <h3>Reach the Studio</h3>
+          <div class="contact-item"><i class="fas fa-location-dot"></i><div><div class="ci-lbl">Studio</div><div class="ci-val" id="ciAddr">Ahmedabad, Gujarat, India</div></div></div>
+          <div class="contact-item"><i class="fas fa-envelope"></i><div><div class="ci-lbl">Email</div><div class="ci-val"><a href="mailto:Buildwithbentzen1@gmail.com" id="ciEmail">Buildwithbentzen1@gmail.com</a></div></div></div>
+          <div class="contact-item"><i class="fas fa-phone"></i><div><div class="ci-lbl">Phone</div><div class="ci-val"><a href="tel:+919998026204" id="ciP1">+91 99980 26204</a><br><a href="tel:+919725314629" id="ciP2">+91 97253 14629</a></div></div></div>
+          <div class="contact-item"><i class="fas fa-clock"></i><div><div class="ci-lbl">Hours</div><div class="ci-val">Mon – Sat · 10:00 – 20:00 IST</div></div></div>
+          <a href="https://wa.me/919998026204" class="wa-btn" target="_blank" rel="noopener" id="waBtn"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+          <div class="social-row" id="socialRow">
+            <a href="https://www.facebook.com/share/183HH4hJPS/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/buildwithbentzen" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/withbentzen" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://wa.me/919998026204" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <form class="form-wrap" id="inquiryForm" novalidate>
+          <h3>Project Inquiry</h3>
+          <div class="form-field"><label>Full Name *</label><input type="text" name="name" required></div>
+          <div class="form-field"><label>Email *</label><input type="email" name="email" required></div>
+          <div class="form-field"><label>Phone (optional)</label><input type="tel" name="phone"></div>
+          <div class="form-field"><label>Service *</label>
+            <select name="service" required id="frmService">
+              <option value="">Select a service</option>
+              <option>App Development</option>
+              <option>Website Development</option>
+              <option>Custom Software Development</option>
+              <option>Facebook Ads</option>
+              <option>Google Ads</option>
+              <option>Instagram Ads</option>
+              <option>WhatsApp Automation</option>
+              <option>UGC Ads</option>
+              <option>Other / Not sure</option>
+            </select>
+          </div>
+          <div class="form-field"><label>Message *</label><textarea name="message" required placeholder="Tell us about your project, goals, timeline..."></textarea></div>
+          <button type="submit" class="form-submit">Send Inquiry <i class="fas fa-paper-plane" style="margin-left:.5rem"></i></button>
+          <div class="form-note">Your message is delivered directly to <strong>Buildwithbentzen1@gmail.com</strong>. Typical reply time — under 24 hours.</div>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+        <div class="map-wrap">
+          <a href="https://maps.google.com/?q=Ahmedabad,Gujarat,India" target="_blank" rel="noopener" class="map-btn"><i class="fas fa-diamond-turn-right"></i>&nbsp;&nbsp;Directions</a>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d235029.87598147!2d72.4396!3d23.0225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e848aba5bd449%3A0x4fcedd11614f6516!2sAhmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1700000000000" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h4><img src="https://i.postimg.cc/tgjX9V2Y/Bentzen-Logo-modified.png" alt="Bentzen"> BENTZEN</h4>
+      <p id="footerAbout">A creative technology studio in Ahmedabad, India. We build apps, websites, custom software and run performance ad campaigns for ambitious brands.</p>
+      <div class="social-row" style="margin-top:1.4rem">
+        <a href="https://www.facebook.com/share/183HH4hJPS/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/buildwithbentzen" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/withbentzen" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://wa.me/919998026204" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Studio</h5>
+      <a href="#about" data-nav>About</a>
+      <a href="#portfolio" data-nav>Portfolio</a>
+      <a href="#blog" data-nav>Blog</a>
+      <a href="#contact" data-nav>Contact</a>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <a href="#" data-svc-link="0">App Development</a>
+      <a href="#" data-svc-link="1">Website Development</a>
+      <a href="#" data-svc-link="2">Custom Software</a>
+      <a href="#" data-svc-link="4">Google Ads</a>
+    </div>
+    <div class="footer-col">
+      <h5>Legal</h5>
+      <a href="#" id="footerPrivacy">Privacy Policy</a>
+      <a href="#" id="footerTerms">Terms & Conditions</a>
+      <a href="#faq" data-nav>FAQ</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div id="copyright">© 2026 Bentzen. All Rights Reserved.</div>
+    <div>
+      <a href="#" id="footerPrivacy2">Privacy</a>·
+      <a href="#" id="footerTerms2">Terms</a>·
+      <a href="#faq" data-nav>FAQ</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll indicator + audio button (kept from original) -->
+<div class="scroll-ind" id="sInd"><span>Scroll</span><div class="scroll-ln"></div></div>
+
+<!-- Chatbot -->
+<button class="chatbot-btn" id="cbBtn" aria-label="Open chat">
+  <i class="fas fa-comment-dots"></i>
+  <span class="cb-badge" id="cbBadge">1</span>
+</button>
+<div class="chatbot-panel" id="cbPanel">
+  <div class="cb-head">
+    <div class="cb-avatar">B</div>
+    <div class="cb-head-txt"><h4>Bentzen Assistant</h4><span>● Online now</span></div>
+    <button class="cb-close" id="cbClose"><i class="fas fa-xmark"></i></button>
+  </div>
+  <div class="cb-body" id="cbBody"></div>
+  <div class="cb-quick" id="cbQuick"></div>
+  <div class="cb-input">
+    <input type="text" id="cbInput" placeholder="Type a message..." autocomplete="off">
+    <button id="cbSend" aria-label="Send"><i class="fas fa-paper-plane"></i></button>
+  </div>
+</div>
+
+<!-- Modal (used for service details, blog articles, privacy, terms) -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <button class="modal-close" id="modalClose"><i class="fas fa-xmark"></i></button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<!-- Ad overlay -->
+<div class="ad-overlay" id="adOverlay">
+  <div class="ad-box">
+    <div class="ad-timer" id="adTimer">Ad · 5s</div>
+    <button class="ad-close" id="adClose" style="display:none"><i class="fas fa-xmark"></i></button>
+    <div id="adMedia"></div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<!-- Live-sync status pill (bottom-left) -->
+<div class="sync-pill" id="syncPill"><div class="dot"></div><span id="syncTxt">Live · Synced</span></div>
+
+<!-- ═════════════════ ADMIN LOGIN ═════════════════ -->
+<div class="admin-login" id="adminLogin">
+  <div class="admin-login-card">
+    <div style="text-align:center;margin-bottom:1.4rem"><img src="https://i.postimg.cc/tgjX9V2Y/Bentzen-Logo-modified.png" style="width:64px;filter:drop-shadow(0 0 24px rgba(200,149,108,.5))"></div>
+    <h2>Bentzen Admin</h2>
+    <div class="sub">Enterprise Control Panel</div>
+    <div class="admin-field"><label>Username</label><input type="text" id="alUser" autocomplete="username" placeholder="Username"></div>
+    <div class="admin-field"><label>Password</label><input type="password" id="alPass" autocomplete="current-password" placeholder="Password"></div>
+    <button class="admin-btn" style="width:100%;padding:.9rem" id="alLogin">Login <i class="fas fa-arrow-right" style="margin-left:.5rem"></i></button>
+    <div id="alErr" style="color:var(--danger);font-size:.78rem;margin-top:.9rem;text-align:center;display:none"></div>
+    <div style="text-align:center;margin-top:1.4rem;font-size:.7rem;color:var(--muted);letter-spacing:.2em;text-transform:uppercase"><a href="#" id="alBack" style="color:var(--muted)">← Back to site</a></div>
+  </div>
+</div>
+
+<!-- ═════════════════ ADMIN PANEL ═════════════════ -->
+<div class="admin-overlay" id="adminPanel">
+  <div class="admin-top">
+    <div class="admin-top-brand">
+      <img src="https://i.postimg.cc/tgjX9V2Y/Bentzen-Logo-modified.png">
+      <span>BENTZEN</span>
+      <span class="badge">ADMIN</span>
+    </div>
+    <div class="admin-top-actions">
+      <button class="admin-view" id="apView"><i class="fas fa-eye"></i>&nbsp; View Site</button>
+      <button class="apub" id="apPublish"><i class="fas fa-cloud-arrow-up"></i>&nbsp; Publish</button>
+      <button class="aexit" id="apExit"><i class="fas fa-right-from-bracket"></i>&nbsp; Logout</button>
+    </div>
+  </div>
+  <div class="admin-body">
+    <aside class="admin-side" id="adminSide">
+      <div class="sec-lbl-side">Overview</div>
+      <a href="#" data-ap="dash" class="active"><i class="fas fa-gauge-high"></i><span>Dashboard</span></a>
+      <a href="#" data-ap="analytics"><i class="fas fa-chart-line"></i><span>Analytics</span></a>
+      <div class="sec-lbl-side">Content</div>
+      <a href="#" data-ap="hero"><i class="fas fa-star"></i><span>Hero & Sliders</span></a>
+      <a href="#" data-ap="services"><i class="fas fa-briefcase"></i><span>Services</span></a>
+      <a href="#" data-ap="serviceLogo"><i class="fas fa-image"></i><span>Service Logo</span></a>
+      <a href="#" data-ap="portfolio"><i class="fas fa-folder-open"></i><span>Portfolio</span></a>
+      <a href="#" data-ap="reviews"><i class="fas fa-star-half-stroke"></i><span>Reviews</span></a>
+      <a href="#" data-ap="blog"><i class="fas fa-newspaper"></i><span>Blog</span></a>
+      <a href="#" data-ap="faq"><i class="fas fa-circle-question"></i><span>FAQ</span></a>
+      <a href="#" data-ap="about"><i class="fas fa-address-card"></i><span>About</span></a>
+      <div class="sec-lbl-side">Design & Features</div>
+      <a href="#" data-ap="design"><i class="fas fa-palette"></i><span>Design / Colors / VFX</span></a>
+      <a href="#" data-ap="features"><i class="fas fa-toggle-on"></i><span>Feature Toggles</span></a>
+      <div class="sec-lbl-side">Marketing</div>
+      <a href="#" data-ap="ads"><i class="fas fa-rectangle-ad"></i><span>Ad Manager</span></a>
+      <a href="#" data-ap="chatbot"><i class="fas fa-robot"></i><span>Chatbot</span></a>
+      <div class="sec-lbl-side">Config</div>
+      <a href="#" data-ap="contact"><i class="fas fa-address-book"></i><span>Contact & Social</span></a>
+      <a href="#" data-ap="seo"><i class="fas fa-magnifying-glass"></i><span>SEO / Meta</span></a>
+      <a href="#" data-ap="nav"><i class="fas fa-bars"></i><span>Navigation</span></a>
+      <a href="#" data-ap="footer"><i class="fas fa-copyright"></i><span>Footer</span></a>
+      <a href="#" data-ap="forms"><i class="fas fa-inbox"></i><span>Form Submissions</span></a>
+      <a href="#" data-ap="danger"><i class="fas fa-triangle-exclamation"></i><span>Reset</span></a>
+    </aside>
+    <main class="admin-main" id="adminMain"></main>
+  </div>
+</div>
+
+<!-- Three.js import map -->
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}
+</script>
+<script type="module" src="script.js"></script>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
